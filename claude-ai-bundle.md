@@ -1,12 +1,3 @@
-# borrowed-brain-pro — Claude.ai Bundle
-# Paste this entire file as your system prompt in Claude.ai, ChatGPT, or any AI with a system prompt field.
-# It includes SKILL.md + all 11 profiles in one block. No other setup needed.
-# Source: https://github.com/DOTfei/borrowed-brain-pro
-
-============================================================
-# SKILL INSTRUCTIONS (SKILL.md)
-============================================================
-
 ---
 name: borrowed-brain-pro
 description: Distills any public figure's thinking into a structured, sourced "thinking profile," then applies it as an extra lens on a real decision. Trigger when the user names a person and asks to think/decide like them, wants their framework or mental model, asks "what would X think," or wants to build/update a saved profile. Also trigger when an existing profile in profiles/ is referenced for a new question, or when the user is unsure how to use this skill. If the user describes a decision without naming anyone and a relevant profile exists, surface it as a one-line suggestion only — never apply unprompted. Do NOT use for creative impersonation or fictional dialogue.
@@ -223,10 +214,9 @@ This is a tool for surfacing an additional angle, not a verdict. Never present t
 Profiles get stale or thin. If the user asks to refresh one, or if you're in Apply mode and the existing profile looks weak (few sources, vague principles, no failure case), offer to re-run Distill mode rather than silently working around a poor profile.
 
 
+================================================================================
 
-============================================================
 # PROFILES INDEX
-============================================================
 
 # Profiles Index
 
@@ -260,13 +250,11 @@ After running Distill mode on a new person, add one row to the table above:
 - **Best for**: 2–4 specific question types (be concrete, not generic). If the profile is thin, say so here too.
 
 
+================================================================================
 
-============================================================
-# BUNDLED PROFILES
-============================================================
+# BUNDLED PRE-BUILT THINKING PROFILES
 
-
---- PROFILE: cal-newport ---
+<!-- PROFILE: cal-newport.md -->
 
 # Cal Newport
 
@@ -323,7 +311,9 @@ Two independent, non-overlapping critiques converge on the same substantive poin
 The bulk of the source material for the Core stance, Default reasoning order, and most Recurring principles is self-published (his own Study Hacks blog) — treat the "reasoning order" and the process-oriented principles (fixed schedules, cost/benefit calculation, structural diagnosis, small experiments) as his stated account of his own practice, not independently verified behavior. The criticism section rests on two independent third-party sources and is comparatively well-supported, but no rebuttal or response from Newport to either was found in this research pass — that absence is itself worth flagging rather than assuming silence means agreement or disagreement. Source material spans roughly 2008 (Fixed-Schedule Productivity) through the Slow Productivity era (2024-ish) and the 2018/undated critique pieces; no attempt was made to check whether his position has shifted since this research was done in 2026-07.
 
 
---- PROFILE: charlie-munger ---
+------------------------------------------------------------
+
+<!-- PROFILE: charlie-munger.md -->
 
 # Charlie Munger
 
@@ -387,7 +377,9 @@ In 2021–2022, Munger made a high-profile investment in Chinese e-commerce gian
 - Sourcing leans significantly on Munger's own speeches and Berkshire/Daily Journal transcripts (self-published/company-controlled), balanced by independent reporting on the Alibaba failure and Alice Schroeder's biography.
 
 
---- PROFILE: chris-voss ---
+------------------------------------------------------------
+
+<!-- PROFILE: chris-voss.md -->
 
 # Chris Voss
 
@@ -450,7 +442,9 @@ Second, a methodological critique from an independent negotiation-focused review
 Source material spans 2011 (Berkley Center interview) through 2024–2026 (podcast and secondary commentary), with the two anchor hostage cases — the 1993 Chase Manhattan Bank robbery and the 2004–2006 Jill Carroll/Paul Johnson cases — sourced from a mix of his own retrospective accounts (in interviews, not the book itself, which was not directly fetched) and independent verification (Wikipedia's Paul Johnson entry). The tactical-empathy and mirroring/calibrated-questions definitions rely partly on MasterClass course material, which is self-published/company-controlled (his own paid product) — treat that specific framing as promotional rather than independently verified, though the WEF and Big Think pieces corroborate the substance independently. The criticism category is real but not deep: I found one substantive independent methodological critique (negotiationandpublicservice.co) and one well-documented independent debunking of a statistic (7-38-55) his materials cite, but did not find peer-reviewed academic critique of his negotiation framework specifically, nor any dispute of his core FBI case history — the criticism here should be read as "thin but genuine," not exhaustive. The Jill Carroll and Paul Johnson case details come from a single interview (Berkley Center, 2011) rather than being independently cross-reported in the same level of detail elsewhere, so treat the specific tactical details of those two cases (versus their basic outcomes, which are independently confirmed) as his own account, not independently verified blow-by-blow.
 
 
---- PROFILE: julia-evans ---
+------------------------------------------------------------
+
+<!-- PROFILE: julia-evans.md -->
 
 # Julia Evans
 
@@ -498,7 +492,9 @@ The material found does not include a substantive third-party criticism or publi
 This person has substantial primary-voice material (her own blog, multiple podcast interviews) but genuinely thin third-party material — especially on the criticism/failure axis required by this profile's process. After several differently-worded search attempts, no independent account of a real controversy or public pushback specific to Julia Evans (as opposed to the Julia language) turned up. This profile is accordingly weighted more toward "what she says about her own process" than "what others observed about her under pressure" — treat the Recurring principles above as reflecting her stated practice more than externally stress-tested behavior, and treat the failure section above as a genuine gap rather than a padded-over one. Nearly every source here is self-published (her own blog) or a primary-voice interview she gave — there is very little independent, arms-length reporting on her in this profile at all, which is a different and more specific gap than just "thin criticism material." Source material spans 2016–2024; no evidence of a major shift in her stated approach across that period, but this hasn't been re-checked since 2026-07.
 
 
---- PROFILE: paul-graham ---
+------------------------------------------------------------
+
+<!-- PROFILE: paul-graham.md -->
 
 # Paul Graham
 
@@ -561,7 +557,9 @@ Y Combinator's batch model under Graham faced significant criticism for encourag
 - Significant reliance on self-published essays and YC official materials, balanced by third-party books (*The Launch Pad*) and journalistic reporting on YC's market impact.
 
 
---- PROFILE: reed-hastings ---
+------------------------------------------------------------
+
+<!-- PROFILE: reed-hastings.md -->
 
 # Reed Hastings
 
@@ -609,7 +607,9 @@ The September 2011 Qwikster split — separating DVD and streaming into two serv
 Well-documented figure — sourcing was not the constraint here. The one soft spot: most "sports team, not family" material comes from the company's own culture deck (self-published/company-controlled) rather than an independent account of it being tested under pressure, so that principle is weighted slightly more toward "stated" than "demonstrated" compared to the delegation and dissent principles, which both have a clear before/after failure case behind them and rest partly on independent reporting (Fast Company, Quartz). The Qwikster material spans 2011 (event) to 2020 (his own retrospective account) — no evidence found of his position on it shifting again since 2020, but this profile is current as of 2026-07 and hasn't been checked against anything more recent than the 2020 book.
 
 
---- PROFILE: richard-feynman ---
+------------------------------------------------------------
+
+<!-- PROFILE: richard-feynman.md -->
 
 # Richard Feynman
 
@@ -666,7 +666,9 @@ In the mid-1950s, Feynman had a real opportunity to identify parity non-conserva
 Source material spans 1952 (private teaching note) through 2019 (Gell-Mann retrospective), with the two anchor episodes — the Cargo Cult Science address and the Challenger investigation — dated 1974 and 1986 respectively, both well-documented and cross-referenced across independent sources. The teaching-philosophy principle relies partly on secondary aggregator sites (fs.blog) quoting Gleick's biography rather than the primary note itself, which is a thinner chain of sourcing than the Challenger and Cargo Cult material; treat that principle as slightly less independently verified than the other three. Separately, in the course of this research, documented personal-conduct criticism of Feynman surfaced (concerning his own anecdotes about his treatment of women, as recounted in "Surely You're Joking, Mr. Feynman!" and since re-examined by critics). That criticism is real and contested among biographers, but it is out of scope for this domain-specific profile, which is limited to his documented scientific reasoning and professional conduct in research contexts — it is noted here only for transparency, not elaborated on or adjudicated.
 
 
---- PROFILE: sam-altman ---
+------------------------------------------------------------
+
+<!-- PROFILE: sam-altman.md -->
 
 # Sam Altman
 
@@ -735,7 +737,9 @@ In November 2023, the OpenAI board fired him citing that he was "not consistentl
 - Official wording of the board firing ("not consistently candid") is inherently vague; specific details emerged later (Helen Toner 2024 article, New Yorker 2026 report), carrying risks of temporal lag and memory reconstruction.
 
 
---- PROFILE: steve-jobs ---
+------------------------------------------------------------
+
+<!-- PROFILE: steve-jobs.md -->
 
 # Steve Jobs
 
@@ -793,7 +797,9 @@ Jobs was removed from operational control of Apple in April 1985 after the Lisa 
 This profile draws on a well-documented public figure with a large volume of primary-voice material (his own speeches and interviews) and substantial independent reporting, so sourcing depth is not the constraint. Two things to flag: first, several of the most-cited anecdotes (the 1997 product-chart meeting, the Microsoft tablet-demo reaction) trace back through secondary retellings to Isaacson's authorized biography rather than to a source Jobs himself put on the record in those exact words — treat those two specifically as biographer-relayed rather than self-attested. Second, the "reality distortion field" criticism is well-independently-documented but the profile found no on-record instance of Jobs directly responding to or revising his view of that specific criticism, unlike the tablet/stylus reversal, which Apple itself effectively conceded by shipping the Pencil in 2015. Source material here spans roughly 1985 (the Apple ouster) to 2012 (Sculley's retrospective comments and the HBR piece), with the primary-voice material concentrated in 1997, 2005, 2008, and 2010.
 
 
---- PROFILE: travis-kalanick ---
+------------------------------------------------------------
+
+<!-- PROFILE: travis-kalanick.md -->
 
 # Travis Kalanick
 
@@ -841,7 +847,9 @@ Following a February 2017 blog post by former Uber engineer Susan Fowler describ
 Material on this figure is abundant but concentrated heavily around the 2017 collapse period (Feb-June 2017) — pre-2017 material (e.g. the New York market-entry framing, ~2011-2013) tends to be framed retrospectively through that lens, which may compress or flatten how his reasoning is described in earlier, less scrutinized years. Sourcing here is mostly independent third-party reporting, which is a stronger evidentiary base than a profile leaning on self-published material — the one self-published source (Uber's own newsroom post) is used only for the regulatory-fight framing, not for the failure/criticism section. Per this skill's guardrails, no claim is made here about his private motives or unstated intentions during the harassment pattern — the profile stays limited to his documented public statements and reported actions, and the "why did the pattern go uncorrected for years" question is flagged as an open gap rather than filled with speculation. This profile has not been checked against anything post-2017 involving Kalanick (e.g. his post-Uber ventures); it should be treated as most reliable for the Uber-era period specifically, per this skill's staleness guidance in Apply Mode.
 
 
---- PROFILE: warren-buffett ---
+------------------------------------------------------------
+
+<!-- PROFILE: warren-buffett.md -->
 
 # Warren Buffett
 
@@ -903,4 +911,7 @@ The 1993 Dexter Shoe acquisition is Buffett's own choice of "worst deal" (2007 l
 
 ## Confidence note
 The circle-of-competence and margin-of-safety principles rely primarily on Buffett's own shareholder letters (self-published, company-controlled material) — these are well-corroborated across independent secondary sources, but the underlying primary quotes themselves come from Berkshire's own communications, which he controls and has every incentive to present favorably. The See's Candies "turning point" narrative and the Schroeder "handicapper, not gambler" characterization rest on independent third-party sourcing (biographer research, financial journalism), which is stronger evidence of a real, externally observed pattern. The Dexter Shoe failure is unusually well corroborated because Buffett's self-published admission (2007 letter) and independent financial journalism's cost reconstruction (Yahoo Finance, Kingswell) agree in substance, which is the strongest kind of evidence this profile draws on. Source material spans 1972 (See's Candies) through late 2025 (Q3 2025 Occidental coverage), so the profile reflects a view that was actively reinforced and restated across roughly five decades rather than a single moment — but note the "20-slot punch card" principle is visibly aspirational rather than strictly followed, per Buffett's own much higher actual transaction count and Berkshire's large multi-year cash holdings.
+
+
+------------------------------------------------------------
 
