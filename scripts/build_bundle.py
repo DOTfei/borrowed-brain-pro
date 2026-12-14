@@ -8,7 +8,7 @@ Concatenates:
 3. All profiles/*.md files (excluding INDEX.md)
 4. All audits/*.md files (Failure Audits)
 5. All packs/*.md files (Domain Brain Packs)
-6. All evals/*.md files (Historical Crisis Evals)
+6. All evals/*.md files (Historical Retrospectives)
 
 Outputs BOTH:
 - borrowed-brain-bundle.md (Universal Multi-Platform Bundle for ChatGPT, Local LLMs, Cursor, etc.)
@@ -87,14 +87,16 @@ def main():
                 pk_content = f.read()
             parts.append(f"<!-- DOMAIN PACK: {pk_name} -->\n\n" + pk_content + "\n\n" + "-" * 60 + "\n\n")
 
-    # 6. All Historical Crisis Evals
+    # 6. All Historical Retrospectives
     if os.path.exists(evals_dir):
-        parts.append("# BUNDLED HISTORICAL CRISIS EVALS\n\n")
+        parts.append("# BUNDLED HISTORICAL RETROSPECTIVES\n\n")
         eval_files = sorted(glob.glob(os.path.join(evals_dir, "*.md")))
         for ev_path in eval_files:
             ev_name = os.path.basename(ev_path)
             with open(ev_path, "r", encoding="utf-8") as f:
                 ev_content = f.read()
+            if "% match" in ev_content.lower() or "blind profile model prediction" in ev_content.lower():
+                raise ValueError(f"{ev_name}: remove unverified prediction claims")
             parts.append(f"<!-- HISTORICAL EVAL: {ev_name} -->\n\n" + ev_content + "\n\n" + "-" * 60 + "\n\n")
 
     full_bundle = "".join(parts)

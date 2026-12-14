@@ -1,7 +1,7 @@
 {
   "name": "borrowed-brain-pro",
   "display_name": "Borrowed Brain Pro",
-  "description": "Decision intelligence system that applies evidence-backed thinking lenses, failure audits, and blind spot detection to real-world decisions. Includes 18 sourced profiles and a portable system-prompt bundle.",
+  "description": "Check evidence, compare decision lenses, plan a small test and review the outcome.",
   "version": "1.0.0",
   "author": "DOTfei",
   "repository": "https://github.com/DOTfei/borrowed-brain-pro",
@@ -9,7 +9,7 @@
   "homepage": "https://github.com/DOTfei/borrowed-brain-pro",
   "license": "MIT",
   "categories": ["decision-making", "thinking-models", "productivity", "research"],
-  "tags": ["mental-models", "decision-support", "thinking-profiles", "claude-skill", "prompt-engineering"],
+  "tags": ["mental-models", "decision-support", "thinking-profiles", "claude-skill", "decision-intelligence"],
   "install": {
     "claude_code": "git clone https://github.com/DOTfei/borrowed-brain-pro.git ~/.claude/skills/borrowed-brain-pro",
     "claude_ai": "Upload SKILL.md via Settings → Capabilities → Skills",

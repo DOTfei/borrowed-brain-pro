@@ -1,18 +1,17 @@
-# Historical Crisis Eval: 2006 Nvidia CUDA Multi-Billion Dollar Bet
+# NVIDIA and CUDA in 2006
 
-*Benchmark Evaluation: Testing Jensen Huang's Profile on Nvidia's 2006 CUDA Wall Street Backlash.*
+Historical retrospective · The outcome was known when this example was written. No blind prediction was recorded.
 
-## 1. The Crisis Scenario (Blind Setup)
-- **Date**: November 2006
-- **Context**: Nvidia introduces CUDA, embedding parallel computing architecture into every GPU shipped. This inflates chip manufacturing costs by hundreds of millions of dollars per quarter during a period when no developer ecosystem or commercial AI/HPC market exists.
-- **The Dilemma**: Wall Street analysts heavily punish Nvidia stock (down 50%+), demanding Huang scrap CUDA and focus on high-margin gaming GPUs.
+## Documented event
 
-## 2. Blind Profile Model Prediction
-Applying [Jensen Huang's Profile](../profiles/jensen-huang.md) (`Zero-Billion-Dollar Market Conviction`, `Full-Stack Co-Design`):
-- **Prediction 1**: Will refuse to abandon CUDA despite intense short-term margin compression and stock drop.
-- **Prediction 2**: Will continue shipping CUDA support on 100% of GPUs to force developer adoption.
-- **Prediction 3**: Will absorb multi-year losses to build the full software stack (cuDNN, libraries) until the zero-billion-dollar market erupts.
+NVIDIA introduced CUDA in 2006 to let developers use GPUs for general computation. [NVIDIA programming guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html)
 
-## 3. Ground Truth Historical Outcome
-- **Actual Action**: Huang held firm for nearly a decade. CUDA became the universal language for accelerated computing, enabling AlexNet in 2012 and powering the modern AI revolution, turning Nvidia into a $3 Trillion+ platform company.
-- **Evaluation Accuracy Score**: **96% Match** — Predicted unwavering platform conviction and refusal to retreat to gaming-only chips.
+## Interpretation and limits
+
+Using the [Jensen Huang profile](../profiles/jensen-huang.md) as a lens, consider this interpretation.
+
+Developer tools may expand the uses of existing hardware. Later adoption cannot establish the odds of success in 2006.
+
+## Question for your decision
+
+Which independent developers have returned to build a second workload?

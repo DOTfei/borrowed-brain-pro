@@ -123,20 +123,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // 7. ROSTER PILLS (Spring Elastic Batch Entrance)
-    if (document.querySelector('.roster-pills')) {
-      gsap.from('.pill', {
-        scrollTrigger: { trigger: '.roster-pills', start: 'top 85%' },
-        opacity: 0,
-        scale: 0.85,
-        y: 18,
-        duration: 0.45,
-        stagger: 0.03,
-        ease: 'back.out(1.4)'
-      });
-    }
-
-    // 8. INSTALLATION TABLE ROWS
+    // 7. INSTALLATION TABLE ROWS
     if (document.querySelector('.install-table')) {
       gsap.from('.install-row', {
         scrollTrigger: { trigger: '.install-table', start: 'top 85%' },
@@ -178,7 +165,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }, { threshold: 0.1 });
 
-    document.querySelectorAll('.mode-card, .bento-cell, .pill, .install-row, .compare-col').forEach(el => {
+    document.querySelectorAll('.mode-card, .bento-cell, .install-row, .compare-col').forEach(el => {
       el.style.opacity = '0';
       el.style.transform = 'translateY(20px)';
       el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';

@@ -1,18 +1,17 @@
-# Historical Crisis Eval: 2023 OpenAI Governance Firing Crisis
+# OpenAI’s 2023 leadership change
 
-*Benchmark Evaluation: Testing Sam Altman's Profile on the November 2023 Board Ouster.*
+Historical retrospective · The outcome was known when this example was written. No blind prediction was recorded.
 
-## 1. The Crisis Scenario (Blind Setup)
-- **Date**: November 17, 2023
-- **Context**: The OpenAI board of directors abruptly fires Sam Altman, citing a breakdown in communication and lack of candidness.
-- **The Dilemma**: How to respond when unexpectedly removed from executive leadership by a non-profit board.
+## Documented event
 
-## 2. Blind Profile Model Prediction
-Applying [Sam Altman's Profile](../profiles/sam-altman.md) (`Act First, Reframe Later`, `Leverage External Alliances`, `Speed & Momentum`):
-- **Prediction 1**: Will not engage in protracted legal defense; will immediately mobilize external investor pressure (Microsoft) and key employee loyalty.
-- **Prediction 2**: Will rapidly create an alternative execution vehicle (announcing joining Microsoft AI) to force the board's hand.
-- **Prediction 3**: Will return reinstated within days and restructure governance without accepting blame.
+OpenAI announced Sam Altman’s return as CEO and a new initial board. [OpenAI announcement](https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/)
 
-## 3. Ground Truth Historical Outcome
-- **Actual Action**: Within 48 hours, Microsoft announced Altman would lead a new AI team; 95%+ of OpenAI employees signed an open letter threatening to leave unless Altman was reinstated. Altman was reinstated as CEO 5 days later with a newly restructured board.
-- **Evaluation Accuracy Score**: **95% Match** — Predicted speed of external mobilization, investor leverage, and rapid post-hoc governance reframing.
+## Interpretation and limits
+
+Using the [Sam Altman profile](../profiles/sam-altman.md) as a lens, consider this interpretation.
+
+The announcement documents a leadership change. It cannot establish which stakeholder caused the reversal or what each participant intended.
+
+## Question for your decision
+
+Who can formally reverse the decision, and what evidence would they require?

@@ -23,11 +23,13 @@
 
 ## ⚡ The Core Difference
 
-| Generic AI Prompt ("Think like Steve Jobs") | Borrowed Brain Pro (Decision Intelligence System) |
-| :--- | :--- |
-| **Output:** Flattering quotes (*"Focus on simplicity and passion!"*) | **Output:** Evidence boundary + assumptions + failure boundary + test |
-| **Flaw:** Conforms to your biases and encourages blind optimism | **Value:** Makes the missing evidence and disconfirming signal explicit |
-| **Next Step:** You build for 3 more months unvalidated | **Next Step:** Commit to a test, then return with the result |
+| Before you commit | What to record |
+| --- | --- |
+| What do you know? | Separate evidence from assumptions. |
+| What could change your mind? | Define a signal and a stop condition. |
+| When will you check? | Set a review date and compare the result with your original prediction. |
+
+[Four historical retrospectives](evals/) show how to question an analogy using documented events. Their outcomes were known in advance.
 
 ---
 

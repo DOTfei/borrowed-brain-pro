@@ -1164,14 +1164,15 @@ body {
 
 .pill {
   display: inline-block;
+  text-decoration: none;
   font-size: 0.82rem;
   font-weight: 500;
   padding: var(--s2) var(--s4);
   border-radius: var(--r-md);
   border: 1px solid var(--border-strong);
-  cursor: default;
-  transition: all 0.15s;
-  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  overflow-wrap: anywhere;
   color: var(--text-secondary);
   background: var(--bg-2);
 }
