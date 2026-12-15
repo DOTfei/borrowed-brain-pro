@@ -1,16 +1,20 @@
 # Decision Review Template
 
-Fill this out after the review date. Read the original Decision Contract first, then record what happened without rewriting the original prediction.
+Read the original Decision Contract first. If the applicable agreement is missing or ambiguous, record what is unknown and request the relevant excerpt before judging the result. Keep the original unchanged.
 
 ## 1. Original Contract
 
 - **Decision ID:**
+- **Source, version and approval status:**
 - **Original Decision Question:**
 - **Selected Option:**
 - **Original Critical Assumptions:**
 - **Original Disconfirming Signal:**
 - **Original Smallest Useful Test:**
-- **Review Date:** YYYY-MM-DD
+- **Original population, task, time limit and denominator:**
+- **Success, stop and inconclusive rules:**
+- **Review trigger and actual start (if known):**
+- **Later proposals vs. approved revisions:** Record each effective date separately. Which observations are still comparable?
 
 ## 2. Evidence Since the Decision
 

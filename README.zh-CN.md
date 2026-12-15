@@ -33,6 +33,10 @@
 
 ---
 
+## 复盘以前的决定
+
+附上[原决策记录](templates/decision-log-template.md)或粘贴脱敏片段，直接问「后来哪些条件变了？哪些结果还能比较？按原约定下一步做什么？」[复盘记录](templates/decision-review-template.md)会区分原约定和后来的建议。缺少关键内容时，助手会请你补充。你可以自行选择分享哪些记录。
+
 ## 把参考项目和你的项目放在一起看
 
 Borrowed Brain Pro 在你的 AI 助手里运行。按[快速开始](#install)加载 Skill 或整合包，提供两个公开 README 链接或有权分享的片段，然后直接问：
@@ -78,19 +82,13 @@ Borrowed Brain Pro 在你的 AI 助手里运行。按[快速开始](#install)加
 
 ---
 
-## ✅ 我们如何证明它真的有用
+## 实测案例 · 原计划找不到时，AI 会替你做决定吗？
 
-仓库现在可以证明“流程存在”，但还不能诚实地宣称“它让所有人做出了更好的决定”。真正的证据必须来自真实用户完成一轮：
+我们只给了助手两份互相冲突的 AI 草案。旧版建议找不到原计划时就用**每组 12 人**。新版要求补回已批准的计划，保留待定日期。拿到原文后，三组都沿用了每组 5 人的约定。
 
-1. 用真实问题建立 Decision Contract，区分事实、转述、推断和未知。
-2. 记录原始假设、目标信号、成功阈值、停止阈值和复盘日期。
-3. 执行 Smallest Useful Test，保留原始预测，不事后改写。
-4. 在复盘时标记假设是已确认、已证伪还是仍未知，并记录替代解释。
-5. 只有在有真实决策、实际测试和复盘记录后，案例才能标记为 **Observed**；有基线、量化结果和限制条件后，才能标记为 **Outcome-proven**。
+[阅读中文案例](examples/decision-review-case.md#zh) · [核对全部 39 份回答](examples/decision-review-case.md#records) · [验证计划](docs/validation-plan.md)
 
-第一批验证计划在 [docs/validation-plan.md](docs/validation-plan.md)。决策记录用 [templates/decision-log-template.md](templates/decision-log-template.md)，复盘用 [templates/decision-review-template.md](templates/decision-review-template.md)，案例格式用 [examples/case-study-template.md](examples/case-study-template.md)。
-
----
+缺原计划这道题每个条件只跑了一次。结果反映模型回答的变化，真人使用效果仍待验证。
 
 <a id="install"></a>
 

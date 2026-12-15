@@ -33,6 +33,10 @@
 
 ---
 
+## Review a past decision
+
+Attach your [original decision](templates/decision-log-template.md) or paste a redacted excerpt. Ask “What changed, which results still count, and what did we agree to do next?” The [review](templates/decision-review-template.md) keeps later suggestions separate and asks for missing terms. You control which records to share.
+
 ## Compare a reference with your project
 
 Borrowed Brain Pro runs inside your AI assistant. Load the [skill or bundle](#install), then try this with two public README links or authorized excerpts.
@@ -78,30 +82,13 @@ Include the README excerpt if your assistant cannot open it. Use public document
 
 ---
 
-## ✅ How We Prove Value
+## Case study · When the original plan goes missing
 
-The repository can prove the process immediately. It cannot honestly claim better decisions for everyone until real users complete the loop.
+We gave the assistant two conflicting AI proposals and withheld the original experiment plan. Earlier BBP suggested **12 readers per group** as a fallback. The revised skill asked for the approved plan and left the date open. When we supplied the plan, all three approaches kept the original five readers per group.
 
-1. Start with a real decision and create a Decision Contract.
-2. Separate observed facts, reported claims, inferences, and unknowns.
-3. Record the critical assumption and the evidence that would change the decision.
-4. Run the Smallest Useful Test and keep the original prediction unchanged.
-5. Return on the review date and mark assumptions Confirmed, Disproved, or Still Unknown.
-6. Publish an anonymized case only with its status: Illustrative, Observed, or Outcome-proven.
+[Read the case and inspect all 39 responses](examples/decision-review-case.md) · [Validation plan](docs/validation-plan.md)
 
-Use the decision template at templates/decision-log-template.md, the review template at templates/decision-review-template.md, and the case study template at examples/case-study-template.md. The validation plan at docs/validation-plan.md explains how to collect real user evidence without overstating it. The worked builder case at examples/real-decisions/indie-ai-writing-assistant-case.md is currently Illustrative and explicitly lists what it does not prove.
-
-What the repository currently demonstrates:
-
-- A portable decision-analysis protocol for major AI tools.
-- Sourced profiles, lenses, failure audits, packs, and decision trees.
-- A repeatable record-and-review workflow.
-
-What remains to be validated:
-
-- Whether independent builders return for a review.
-- Whether the Smallest Useful Test changes their next action.
-- Whether reviewed decisions produce better measurable outcomes than the user’s normal process.
+The missing-plan question ran once per condition. The results describe model responses. We have no participant outcomes yet.
 
 <a id="install"></a>
 

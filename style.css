@@ -759,6 +759,10 @@ body {
   background: var(--bg-0);
 }
 
+.proof-section .modes-grid {
+  margin-bottom: var(--s6);
+}
+
 .modes-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;

@@ -7,6 +7,7 @@
 ## 1. Decision Frame
 
 - **Decision ID:**
+- **Version, approval source and effective date:** Leave pending until confirmed. Save revisions separately and link the prior record.
 - **Date:** YYYY-MM-DD
 - **Decision Owner:**
 - **Decision Question:**
@@ -80,7 +81,7 @@
 - **Success Threshold:**
 - **Stop or Change Threshold:**
 - **Due Date:** YYYY-MM-DD
-- **Review Date:** YYYY-MM-DD
+- **Review date or triggering event:** Keep relative to the trigger until it occurs.
 - **Status:** Draft / Committed / Review Pending
 
 ---
