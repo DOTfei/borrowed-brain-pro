@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://DOTfei.github.io/borrowed-brain-pro/"><img src="https://img.shields.io/badge/Website-Live%20Demo-success" alt="Website"></a>
+  <a href="https://DOTfei.github.io/borrowed-brain-pro/"><img src="https://img.shields.io/badge/Website-Guide-success" alt="Website guide"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License"></a>
   <a href="audits/INDEX.md"><img src="https://img.shields.io/badge/Failure%20Audits-Empirical-red.svg" alt="Audits"></a>
   <a href="SKILL.md"><img src="https://img.shields.io/badge/Skill-v1.0.0-6b4fbb" alt="Skill Version"></a>
@@ -32,6 +32,14 @@
 [Four historical retrospectives](evals/) show how to question an analogy using documented events. Their outcomes were known in advance.
 
 ---
+
+## Compare a reference with your project
+
+Borrowed Brain Pro runs inside your AI assistant. Load the [skill or bundle](#install), then try this with two public README links or authorized excerpts.
+
+> A is [reference]. B is [my project]. Can a first-time user find the install instructions? I can only change B's README. Show evidence from both, what to keep, and one change I can test.
+
+You can use the current workspace as B if your assistant can read it. [See a complete comparison](examples/project-comparison.md).
 
 ## Try a product teardown
 
@@ -94,6 +102,8 @@ What remains to be validated:
 - Whether independent builders return for a review.
 - Whether the Smallest Useful Test changes their next action.
 - Whether reviewed decisions produce better measurable outcomes than the user’s normal process.
+
+<a id="install"></a>
 
 ## 🚀 Quickstart
 

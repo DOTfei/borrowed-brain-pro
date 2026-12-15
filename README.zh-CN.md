@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://DOTfei.github.io/borrowed-brain-pro/"><img src="https://img.shields.io/badge/Website-Live%20Demo-success" alt="Website"></a>
+  <a href="https://DOTfei.github.io/borrowed-brain-pro/"><img src="https://img.shields.io/badge/Website-Guide-success" alt="使用指南"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License"></a>
   <a href="audits/INDEX.md"><img src="https://img.shields.io/badge/Failure%20Audits-Empirical-red.svg" alt="Audits"></a>
   <a href="SKILL.md"><img src="https://img.shields.io/badge/Skill-v1.0.0-6b4fbb" alt="Skill Version"></a>
@@ -32,6 +32,14 @@
 [四篇历史回顾](evals/)用有出处的事件说明类比的局限。撰写时已知结果，无法据此计算预测准确率。
 
 ---
+
+## 把参考项目和你的项目放在一起看
+
+Borrowed Brain Pro 在你的 AI 助手里运行。按[快速开始](#install)加载 Skill 或整合包，提供两个公开 README 链接或有权分享的片段，然后直接问：
+
+> A 是[参考项目]，B 是[我的项目]。新用户能快速找到安装步骤吗？我只能改 B 的 README。请列出两边的证据，告诉我哪些做法值得保留，优先试哪一项改动。
+
+如果助手能读取当前项目，也可以直接说「B 就是当前项目」。[查看完整对照示例](examples/project-comparison.md)
 
 ## 试试产品拆解
 
@@ -83,6 +91,8 @@
 第一批验证计划在 [docs/validation-plan.md](docs/validation-plan.md)。决策记录用 [templates/decision-log-template.md](templates/decision-log-template.md)，复盘用 [templates/decision-review-template.md](templates/decision-review-template.md)，案例格式用 [examples/case-study-template.md](examples/case-study-template.md)。
 
 ---
+
+<a id="install"></a>
 
 ## 🚀 极简快速开始
 
