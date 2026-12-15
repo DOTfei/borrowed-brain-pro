@@ -33,6 +33,14 @@
 
 ---
 
+## Try a product teardown
+
+With the skill or bundle loaded, ask in plain language.
+
+> Study the worked example in this README. Could showing the output before installation help a new builder start? Give me evidence, a competing explanation and one test.
+
+Include the README excerpt if your assistant cannot open it. Use public documentation or redacted material you can share. The workflow covers visible product choices and excludes private internals, hidden prompts and access bypasses. [See a worked teardown](examples/product-teardown.md).
+
 ## 🔬 Worked Decision Example
 
 > **Status: Illustrative.** This example demonstrates the format. It is not a user success story, product telemetry, or proof that the recommendation was correct.
